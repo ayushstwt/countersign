@@ -547,11 +547,12 @@ tocar el motor de políticas:
 - **`CheckpointSink`:** un testigo para los checkpoints: un bucket con object lock, Kafka o tu SIEM
 
 Pasar el test de contrato del puerto en `countersign-test` es el requisito para hacer merge (hoy existen
-`AuditSinkContract`, `CheckpointSinkContract`, `DecisionListenerContract`, `RedactorContract` y
-`ReceiptSignerContract`; escribir los contratos de los otros puertos es una buena primera contribución). Empieza por
-[`CONTRIBUTING.md`](CONTRIBUTING.md) (en inglés); los issues con la etiqueta `good first issue` son el mejor punto
-de partida. El código, los comentarios y los commits se escriben en inglés, pero puedes abrir issues y discusiones
-en español. Para reportar una vulnerabilidad, consulta [`SECURITY.md`](SECURITY.md).
+`ApprovalGatewayContract`, `AuditSinkContract`, `CheckpointSinkContract`, `DecisionListenerContract`,
+`RedactorContract` y `ReceiptSignerContract`; escribir los contratos de los otros puertos es una buena primera
+contribución). Empieza por [`CONTRIBUTING.md`](CONTRIBUTING.md) (en inglés); los issues con la etiqueta
+`good first issue` son el mejor punto de partida. El código, los comentarios y los commits se escriben en inglés,
+pero puedes abrir issues y discusiones en español. Para reportar una vulnerabilidad, consulta
+[`SECURITY.md`](SECURITY.md).
 
 Si Countersign te parece útil, una ⭐ ayuda a que otros equipos de Spring lo encuentren.
 

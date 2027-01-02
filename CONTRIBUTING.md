@@ -28,7 +28,7 @@ without touching the policy engine.
 | Port               | What an implementation does                               | Contract test in `countersign-test` |
 |--------------------|-----------------------------------------------------------|-------------------------------------|
 | `AuditSink`        | Stores receipts: Kafka, S3, OpenSearch, a SIEM            | `AuditSinkContract`                 |
-| `ApprovalGateway`  | Asks a human to approve a call: Slack, Teams, email, a UI | Not yet: a good first contribution  |
+| `ApprovalGateway`  | Asks a human to approve a call: Slack, Teams, email, a UI | `ApprovalGatewayContract`           |
 | `ReceiptSigner`    | Signs receipt hashes: KMS, HSM, Vault                     | `ReceiptSignerContract`             |
 | `Redactor`         | Masks data in tool calls: national ids, cards, IBANs      | `RedactorContract`                  |
 | `CheckpointSink`   | Keeps checkpoints out of the audit store's reach: S3 with object lock, Kafka, a SIEM | `CheckpointSinkContract` |
