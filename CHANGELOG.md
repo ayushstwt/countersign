@@ -49,6 +49,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - `DecisionListenerContract` in `countersign-test`: the tests every `DecisionListener` must pass. It checks that a
   listener handles every kind of event the guard can send, and withheld results, without throwing. Both Micrometer
   listeners pass it.
+- `ApprovalGatewayContract` in `countersign-test`: the tests every `ApprovalGateway` must pass. It checks that asking
+  does not wait for the human, that the answer and the approver arrive unchanged, that a withdrawn request stays
+  withdrawn, and that concurrent requests each get their own answer. `InMemoryApprovalGateway` passes it.
 
 - `@ToolPolicy(id = "...")` ([ADR 0019](docs/adr/0019-tool-policy-annotation.md)), documented since 0.1.0 and now
   implemented. On a `@Tool` method, it adds the tool to the targets of the configured policy (or `Policy` bean) with
