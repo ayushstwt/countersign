@@ -9,7 +9,8 @@ Countersign is pre-1.0. Fixes go into the latest minor release only.
 
 | Version | Supported |
 |---------|-----------|
-| 0.1.x   | Yes       |
+| 0.3.x   | Yes       |
+| < 0.3   | No        |
 
 ## Reporting a vulnerability
 
